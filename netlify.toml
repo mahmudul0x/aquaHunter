@@ -1,0 +1,23 @@
+# Netlify config for the AquaHunter privacy policy site.
+# This is a plain static site — no build step, no dependencies.
+#
+# Two ways to deploy:
+#
+# A) Push the CONTENTS of this folder as their own GitHub repo (recommended,
+#    matches "just push the privacy page"). Netlify auto-detects this file and
+#    serves index.html. Leave settings as-is in the Netlify UI.
+#
+# B) Push the whole game repo and set Netlify's "Base directory" to
+#    "privacy-site" in Site settings → Build & deploy.
+#
+# In both cases there is nothing to build.
+
+[build]
+  publish = "."
+  command = ""
+
+# Friendly URL: /privacy also serves the policy (handy for the Play Console URL).
+[[redirects]]
+  from = "/privacy"
+  to = "/"
+  status = 200
